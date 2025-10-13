@@ -1,4 +1,4 @@
-# Awesome Farcaster [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+ Awesome Farcaster [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 ## Clients
 
