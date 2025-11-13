@@ -164,8 +164,8 @@ These bots are available on Farcaster. You can mention them in a cast to get a r
 
 - [Neynar](https://neynar.com)
   - Infrastructure services and development tools.
-- [Airstack API Studio](https://app.airstack.xyz)
-- [Airstack Explorer](https://explorer.airstack.xyz)
+- [Airstack API Studio](https://app.airstack.xyz) - Visual API builder for Farcaster and onchain data.
+- [Airstack Explorer](https://explorer.airstack.xyz) - Interactive explorer for onchain and Farcaster data.
 - [Wield APIs](https://docs.wield.xyz)
   - Free & open-source APIs for Farcaster.
 - [dTech](https://dtech.vision/)
